@@ -1,7 +1,7 @@
 Troubleshooting
 
 ## T1: Nothing Babel file
-Solution: you have to get .babelrc file
+* Solution: You have to get **.babelrc** file
 ```
 $ npm start
 
