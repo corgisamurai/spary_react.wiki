@@ -2,6 +2,7 @@ Troubleshooting
 
 ## T1: Nothing Babel file
 * Solution: You have to get **.babelrc** file
+* Trouble is below
 ```
 $ npm start
 
