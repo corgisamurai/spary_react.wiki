@@ -1,12 +1,11 @@
 Troubleshooting
 
 ## T1: Nothing Babel file
-
+Solution: you have to get .babelrc file
 ```
-You have new mail in /var/mail/kinoshitakazunori
-kika-pc:spary_react kinoshitakazunori$ npm start
+$ npm start
 
-> test_react@1.0.0 start /Users/kinoshitakazunori/pastoraldog/corgi_samurai/spary_react
+> test_react@1.0.0 start ~/corgi_samurai/spary_react
 > webpack-dev-server --port 4000
 
  http://localhost:4000/webpack-dev-server/
