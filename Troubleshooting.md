@@ -2,7 +2,7 @@ Troubleshooting
 
 ## T1: Nothing Babel file
 
-
+```
 You have new mail in /var/mail/kinoshitakazunori
 kika-pc:spary_react kinoshitakazunori$ npm start
 
@@ -28,5 +28,4 @@ Module build failed: SyntaxError: Unexpected token (22:3)
   25 | 			</div>
 
 webpack: bundle is now VALID.
-
-'''
+```
